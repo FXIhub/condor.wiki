@@ -10,7 +10,7 @@
 
 ### 3) Install nfft with openmp support
 
-LLVM installs by default to `/usr/local/opt/llvm`. Set up environment variables for installation with clang from LLVM:
+LLVM installs by default to `/usr/local/opt/llvm`. Set up a couple of environment variables for the installation with clang from LLVM:
 
 ```
 export PATH="/usr/local/opt/llvm/bin":$PATH
@@ -21,7 +21,7 @@ export LD_LIBRARY_PATH="/usr/local/opt/llvm/lib":$LD_LIBRARY_PATH
 export CC="/usr/local/opt/llvm/bin/clang"
 ```
 
-Then download, configure, compile, and install NFFT:
+Then download, configure, compile, and install the NFFT library:
 
 ```
 wget https://www-user.tu-chemnitz.de/~potts/nfft/download/nfft-3.3.2.tar.gz
@@ -35,7 +35,7 @@ cd ..
 
 ### 4) Install Condor with openmp
 
-Navigate to the Condor directory and remove old installation:
+Navigate to the Condor directory and remove any old installation if existing:
 
 `python ./uninstall.py`
 
