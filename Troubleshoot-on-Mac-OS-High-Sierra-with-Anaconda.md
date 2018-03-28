@@ -4,12 +4,12 @@ Follow general instructions: [http://condor.readthedocs.io/en/latest/index.html]
 
 **Issues and fixes:**
 
-## 1) ERROR: nfft3.h not found
+### 1) ERROR: nfft3.h not found
 
-*Fix:* Make sure that NFFT was successfully installed and then locate nfft3.h. If the file is located for example in /usr/local/include/ try install again with:
-`python setup.py install --nfft-include-dir /usr/local/include/`
+*Fix:* Make sure that NFFT was successfully installed and then locate nfft3.h. If the file is located in a non-standard directory define it witgh:
+`python setup.py install --nfft-include-dir /where/nff3.h/is/located`
 
-## 2) SPSIM installation
+### 2) SPSIM installation
 
 While install Spsim (after installing Libspimage)
 The SPIMAGE_INCLUDE_DIR and SPIMAGE_LIBRARY setting parameters were blank under the configuration setting while using CCMAKE. This led to the following warnings being issued:
@@ -42,9 +42,10 @@ The SPIMAGE_INCLUDE_DIR and SPIMAGE_LIBRARY setting parameters were blank under 
 
 Libspimage was reinstalled to /usr/local. spimage.h and libspimage.dylib were located and cmake variables were set accordingly:
 
+```
 SPIMAGE_INCLUDE_DIR = /usr/local/include
 SPIMAGE_LIBRARY = /usr/local/bin64/libspimage.dylib
-
+```
 
 
 
