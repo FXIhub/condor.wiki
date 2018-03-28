@@ -27,7 +27,7 @@ Then download, configure, compile, and install NFFT:
 wget https://www-user.tu-chemnitz.de/~potts/nfft/download/nfft-3.3.2.tar.gz
 tar xvzf nfft-3.3.2.tar.gz
 cd nfft-3.3.2
-./configure
+./configure --enable-openmp
 make
 make install
 cd ..
